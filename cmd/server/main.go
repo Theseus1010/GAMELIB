@@ -12,7 +12,7 @@ import (
 )
 
 func main() {
-	env := flag.String("env", "dev", "env for start")
+	env := flag.String("env", "dev", "env for start") //kak rabotaet
 	flag.Parse()
 
 	if err := config.ParseConfig(*env); err != nil {

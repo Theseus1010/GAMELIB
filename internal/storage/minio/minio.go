@@ -31,6 +31,8 @@ func NewStorage(cfg MinioConfig) (Client, error) {
 	}, err
 }
 
+// dont understand
+// ctx для return ?
 func CreateImageBucket(ctx context.Context, client *minio.Client, bucketName string) {
 	location := "us-east-1"
 	err := client.MakeBucket(ctx, bucketName, minio.MakeBucketOptions{Region: location})
